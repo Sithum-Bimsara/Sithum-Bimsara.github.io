@@ -26,8 +26,8 @@ const config: PortfolioConfig = {
 
   hero: {
     eyebrow: 'Full-Stack • Mobile • DevOps • AI/ML Engineer',
-    title: 'Full-Stack & *AI Engineer.*',
-    intro: 'I engineer intelligent web and mobile apps, integrate AI/ML models, and automate scalable cloud infrastructure.',
+    title: 'Full-Stack & *DevOps Engineer.*',
+    intro: 'I architect resilient cloud platforms, automated CI/CD pipelines, and high-performance web and mobile applications with AI integration.',
     backdropWord: 'SITHUM',
     // Your animated hero. Full guide: README, "Create your animated hero".
     video: 'media/hero.mp4',
@@ -38,8 +38,9 @@ const config: PortfolioConfig = {
     primaryCta: { label: 'See my work', href: '#work' },
     secondaryCta: { label: 'Download resume', href: 'media/resume.pdf' },
     quickFacts: [
-      { value: 'Full-Stack', label: 'Web & mobile applications' },
-      { value: 'End-to-End', label: 'From concept to cloud deployment' },
+      { value: 'Cloud & DevOps', label: 'AWS (ECS/ECR), Docker & CI/CD' },
+      { value: 'Full-Stack', label: 'Web, mobile & enterprise apps' },
+      { value: 'AI & ML', label: 'LLMs, PyTorch & smart automation' },
     ],
   },
 
@@ -139,7 +140,7 @@ const config: PortfolioConfig = {
       {
         role: 'Associate Software Engineer',
         company: 'Suntec Solutions (Pvt) Ltd',
-        location: 'Sri Lanka',
+        location: 'Rawathawaththa, Sri Lanka',
         start: '07/2026',
         end: 'Present',
         summary: 'Developing multi-tenant accounting systems, companion mobile applications, and enterprise platforms.',
