@@ -63,7 +63,7 @@ const config: PortfolioConfig = {
     badge: {
       org: 'Engineering',
       // A square headshot. Example: 'media/headshot.jpg'
-      photo: '',
+      photo: 'media/headshot.jpg',
       role: 'Full-Stack & AI Engineer',
       idNumber: 'SBW-2003-DEV',
       back: [
