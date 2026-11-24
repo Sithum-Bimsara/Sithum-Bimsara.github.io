@@ -26,7 +26,7 @@ const config: PortfolioConfig = {
 
   hero: {
     eyebrow: 'Full-Stack • Mobile • DevOps • AI/ML Engineer',
-    title: 'Full-Stack & *DevOps Engineer.*',
+    title: 'Full-Stack *Engineer.*',
     intro: 'I architect resilient cloud platforms, automated CI/CD pipelines, and high-performance web and mobile applications with AI integration.',
     backdropWord: 'SITHUM',
     // Your animated hero. Full guide: README, "Create your animated hero".
@@ -38,7 +38,7 @@ const config: PortfolioConfig = {
     primaryCta: { label: 'See my work', href: '#work' },
     secondaryCta: { label: 'Download resume', href: 'media/resume.pdf' },
     quickFacts: [
-      { value: 'Cloud & DevOps', label: 'AWS (ECS/ECR), Docker & CI/CD' },
+      { value: 'Cloud & DevOps', label: 'AWS, K8s, Docker & CI/CD' },
       { value: 'Full-Stack', label: 'Web, mobile & enterprise apps' },
       { value: 'AI & ML', label: 'LLMs, PyTorch & smart automation' },
     ],
