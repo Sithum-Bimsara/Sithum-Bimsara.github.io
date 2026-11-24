@@ -118,8 +118,11 @@ export function Badge() {
               </dl>
               <div className="mt-auto">
                 <div className="serif-accent text-3xl text-accent">{name.split(' ')[0]}</div>
-                <div className="mt-2 font-mono text-[9px] uppercase tracking-[0.15em] text-paper/40">
-                  If found, return to {config.contact.email}
+                <div className="mt-2 font-mono text-[8.5px] uppercase tracking-[0.1em] text-paper/40">
+                  If found, return to:
+                  <div className="mt-0.5 break-all text-[8px] tracking-normal text-paper/50">
+                    {config.contact.email}
+                  </div>
                 </div>
               </div>
             </div>
