@@ -7,15 +7,15 @@ import type { PortfolioConfig } from './types.ts';
   1. Replace every example below with your own details.
   2. Put your photos and video in /public/media.
   3. Tip: wrap a word in *asterisks* in any title to make it italic serif.
-     Example: 'Hi, I\'m *Alex.*'
+     Example: 'Hi, I\'m *Sithum.*'
   Save, and the site updates instantly while `npm run dev` is running.
 */
 
 const config: PortfolioConfig = {
   site: {
-    title: 'Alex Morgan | Senior DevOps Engineer',
-    description: 'Senior DevOps Engineer. I build reliable platforms on AWS and Kubernetes.',
-    logo: 'Alex Morgan',
+    title: 'Sithum Bimsara | Full-Stack, Mobile, DevOps & AI Engineer',
+    description: 'Full-Stack, Mobile, DevOps & AI/ML Engineer. Building scalable applications and intelligent cloud systems.',
+    logo: 'Sithum Bimsara',
     // One accent colour. Everything else stays black and white.
     accent: '#F5A623',
     // Keeps a small "Template by Vishal Nigam" link in the footer. Set to false to remove it.
@@ -25,13 +25,11 @@ const config: PortfolioConfig = {
   },
 
   hero: {
-    eyebrow: 'Senior DevOps Engineer / AWS and Kubernetes',
-    title: 'Platform *Engineer.*',
-    intro: 'I build cloud platforms that ship fast and stay up. Currently helping teams run Kubernetes at scale.',
-    backdropWord: 'ALEX',
+    eyebrow: 'Full-Stack • Mobile • DevOps • AI/ML Engineer',
+    title: 'Full-Stack & *AI Engineer.*',
+    intro: 'I engineer intelligent web and mobile apps, integrate AI/ML models, and automate scalable cloud infrastructure.',
+    backdropWord: 'SITHUM',
     // Your animated hero. Full guide: README, "Create your animated hero".
-    // Path 1 (image only): video: '', poster: 'media/hero.jpg'
-    // Path 2 (talking video): video: 'media/hero.mp4', poster: 'media/hero.jpg'
     video: 'media/hero.mp4',
     poster: 'media/hero.jpg',
     // Optional: the same video with a transparent background (.webm) so your name shows around you.
@@ -40,155 +38,137 @@ const config: PortfolioConfig = {
     primaryCta: { label: 'See my work', href: '#work' },
     secondaryCta: { label: 'Download resume', href: 'media/resume.pdf' },
     quickFacts: [
-      { value: '7+ yrs', label: 'in cloud and DevOps' },
-      { value: '99.95%', label: 'uptime on the platforms I run' },
+      { value: '4-in-1', label: 'Web, Mobile, AI & Cloud' },
+      { value: 'End-to-End', label: 'From concept to production' },
     ],
   },
 
   about: {
-    greeting: "Hi, I'm *Alex.*",
+    greeting: "Hi, I'm *Sithum.*",
     paragraphs: [
-      'I make cloud platforms boring, in the best way. Predictable deploys, quiet pagers, happy developers.',
-      'Right now I run the Kubernetes platform for a fintech team of 80 engineers. Before that, I moved a monolith from on-prem to AWS.',
-      'Outside work I write about infrastructure as code and mentor junior engineers.',
+      'I bridge the gap between software engineering, mobile development, machine learning, and cloud infrastructure.',
+      'From creating responsive web platforms and cross-platform mobile apps to fine-tuning AI workflows and automating deployment pipelines, I build reliable, production-ready software systems.',
+      'Passionate about continuous learning, modern developer tooling, and shipping high-impact products that solve real-world problems.',
     ],
     buttons: [
-      { label: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/your-profile' },
-      { label: 'View GitHub', href: 'https://github.com/your-username' },
+      { label: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/sithumwickramanayake/' },
+      { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     ],
     facts: [
-      { label: 'Based in', value: 'Toronto, ON' },
-      { label: 'Focus', value: 'Platform engineering' },
-      { label: 'Cloud', value: 'AWS, Azure' },
-      { label: 'Open to', value: 'Senior and lead roles' },
+      { label: 'Focus', value: 'Full-Stack, Mobile & AI/ML' },
+      { label: 'Cloud & Ops', value: 'AWS, Docker & CI/CD' },
+      { label: 'Mobile', value: 'Cross-platform & Native' },
+      { label: 'Open to', value: 'Software & Engineering Roles' },
     ],
     badge: {
-      org: 'Platform Team',
+      org: 'Engineering',
       // A square headshot. Example: 'media/headshot.jpg'
       photo: '',
-      role: 'DevOps Engineer',
-      idNumber: 'DO-0420-TO',
+      role: 'Full-Stack & AI Engineer',
+      idNumber: 'SBW-2003-DEV',
       back: [
-        { label: 'Region', value: 'us-east-1' },
-        { label: 'Access', value: 'Production' },
-        { label: 'On-call', value: 'Weekly' },
-        { label: 'Since', value: '2018' },
+        { label: 'Specialty', value: 'Full-Stack & Mobile' },
+        { label: 'DevOps', value: 'Cloud Automation' },
+        { label: 'AI/ML', value: 'LLMs & Vision' },
+        { label: 'Status', value: 'Available' },
       ],
     },
   },
 
   skills: {
     title: 'Tools of the *trade.*',
-    subtitle: 'My periodic table. Hover any element.',
-    // Each column of the table. Add, remove, or rename.
+    subtitle: 'My periodic table across Full-Stack, Mobile, AI/ML, and DevOps. Hover any element.',
     groups: [
-      { id: 'cloud', label: 'Cloud' },
-      { id: 'iac', label: 'IaC' },
-      { id: 'containers', label: 'Containers' },
-      { id: 'cicd', label: 'CI/CD' },
-      { id: 'observe', label: 'Observability' },
-      { id: 'code', label: 'Code' },
+      { id: 'fullstack', label: 'Full-Stack' },
+      { id: 'mobile', label: 'Mobile' },
+      { id: 'ai', label: 'AI & ML' },
+      { id: 'devops', label: 'DevOps & Cloud' },
+      { id: 'data', label: 'Data & DB' },
     ],
     // symbol = 1 or 2 letters. group must match an id above. note is optional.
     elements: [
-      { symbol: 'Aw', name: 'AWS', group: 'cloud', note: 'Primary cloud. 6 years.' },
-      { symbol: 'Az', name: 'Azure', group: 'cloud' },
-      { symbol: 'Ia', name: 'IAM', group: 'cloud', note: 'Least privilege, always.' },
-      { symbol: 'Vp', name: 'VPC', group: 'cloud' },
-      { symbol: 'Tf', name: 'Terraform', group: 'iac', note: 'Every resource in code.' },
-      { symbol: 'An', name: 'Ansible', group: 'iac' },
-      { symbol: 'Pu', name: 'Pulumi', group: 'iac' },
-      { symbol: 'K8', name: 'Kubernetes', group: 'containers', note: 'Ran 40+ clusters.' },
-      { symbol: 'Dk', name: 'Docker', group: 'containers' },
-      { symbol: 'Hm', name: 'Helm', group: 'containers' },
-      { symbol: 'Gh', name: 'GitHub Actions', group: 'cicd' },
-      { symbol: 'Ac', name: 'Argo CD', group: 'cicd', note: 'GitOps for every app.' },
-      { symbol: 'Jk', name: 'Jenkins', group: 'cicd' },
-      { symbol: 'Pr', name: 'Prometheus', group: 'observe' },
-      { symbol: 'Gf', name: 'Grafana', group: 'observe' },
-      { symbol: 'Dd', name: 'Datadog', group: 'observe' },
-      { symbol: 'Py', name: 'Python', group: 'code' },
-      { symbol: 'Go', name: 'Go', group: 'code' },
-      { symbol: 'Sh', name: 'Bash', group: 'code' },
+      { symbol: 'Ts', name: 'TypeScript', group: 'fullstack', note: 'Type-safe scalable code.' },
+      { symbol: 'Js', name: 'JavaScript', group: 'fullstack' },
+      { symbol: 'Re', name: 'React', group: 'fullstack', note: 'Modern interactive UIs.' },
+      { symbol: 'Nx', name: 'Next.js', group: 'fullstack', note: 'Full-stack SSR and API routes.' },
+      { symbol: 'No', name: 'Node.js', group: 'fullstack' },
+      { symbol: 'Py', name: 'Python', group: 'fullstack', note: 'AI, scripting, and APIs.' },
+      { symbol: 'Fp', name: 'FastAPI', group: 'fullstack', note: 'High-performance Python APIs.' },
+      { symbol: 'Tl', name: 'Tailwind CSS', group: 'fullstack' },
+
+      { symbol: 'Rn', name: 'React Native', group: 'mobile', note: 'Cross-platform mobile apps.' },
+      { symbol: 'Fl', name: 'Flutter', group: 'mobile' },
+      { symbol: 'Kt', name: 'Kotlin', group: 'mobile' },
+      { symbol: 'Sw', name: 'Swift', group: 'mobile' },
+
+      { symbol: 'Pt', name: 'PyTorch', group: 'ai', note: 'Model training and deep learning.' },
+      { symbol: 'Tf', name: 'TensorFlow', group: 'ai' },
+      { symbol: 'Lc', name: 'LangChain', group: 'ai', note: 'Building LLM applications.' },
+      { symbol: 'Hf', name: 'Hugging Face', group: 'ai' },
+      { symbol: 'Oa', name: 'OpenAI API', group: 'ai' },
+
+      { symbol: 'Aw', name: 'AWS', group: 'devops', note: 'Cloud architecture & compute.' },
+      { symbol: 'Dk', name: 'Docker', group: 'devops', note: 'Containerizing everything.' },
+      { symbol: 'K8', name: 'Kubernetes', group: 'devops' },
+      { symbol: 'Gh', name: 'GitHub Actions', group: 'devops', note: 'Automated CI/CD workflows.' },
+      { symbol: 'Nf', name: 'Nginx', group: 'devops' },
+
+      { symbol: 'Pg', name: 'PostgreSQL', group: 'data', note: 'Relational data modeling.' },
+      { symbol: 'Mg', name: 'MongoDB', group: 'data' },
+      { symbol: 'Rd', name: 'Redis', group: 'data', note: 'Caching & message queues.' },
+      { symbol: 'Sq', name: 'SQLite', group: 'data' },
     ],
   },
 
-  // Your work history. Delete this whole block to hide the section.
-  // Tip: let Claude fill this from your resume. See README, "Build it with Claude".
+  // Your work history. You can edit this when you add your detailed resume jobs.
   experience: {
-    title: 'Seven years, *one thread.*',
-    subtitle: 'Making platforms boring, in the best way.',
+    title: 'Engineering *journey.*',
+    subtitle: 'Building systems from code to cloud.',
     jobs: [
       {
-        role: 'Senior Platform Engineer',
-        company: 'Example Fintech Inc.',
-        location: 'Toronto, ON',
-        start: '03/2022',
+        role: 'Full-Stack & AI/ML Engineer',
+        company: 'Independent / Projects',
+        location: 'Remote',
+        start: '2023',
         end: 'Present',
-        summary: 'I run the Kubernetes platform for a team of 80 engineers.',
+        summary: 'Architecting full-stack web and mobile apps, deploying AI models, and managing cloud infrastructure.',
         highlights: [
-          'Built a self-service platform so teams create namespaces, pipelines and dashboards on their own. Setup time went from 3 days to 10 minutes.',
-          'Moved 40+ services to GitOps with Argo CD, so every change is reviewed and every deploy can be rolled back.',
-          'Rebuilt alerting across 60 services. Mean time to detect dropped from 20 minutes to 3.',
-          'Mentor four junior engineers through on-call and design reviews.',
+          'Developed modern web and cross-platform mobile applications with high-performance architectures.',
+          'Integrated generative AI and machine learning pipelines into live production products.',
+          'Automated CI/CD deployment workflows and containerized services with Docker and AWS.',
         ],
-        stack: ['EKS', 'Terraform', 'Argo CD', 'Prometheus'],
-      },
-      {
-        role: 'DevOps Engineer',
-        company: 'Example Retail Co.',
-        location: 'Toronto, ON',
-        start: '06/2018',
-        end: '03/2022',
-        highlights: [
-          'Led the move of a 10-year-old monolith and 42 services from on-prem to AWS with zero downtime.',
-          'Cut infrastructure cost by about 30% in the first year after the migration.',
-        ],
-        stack: ['AWS', 'Terraform', 'Docker', 'Jenkins'],
+        stack: ['React', 'TypeScript', 'Python', 'AWS', 'Docker', 'FastAPI'],
       },
     ],
-    earlier: [{ role: 'Systems Administrator', company: 'Example Hosting', years: '2016 – 2018' }],
-    education: [{ degree: 'B.Sc., Computer Science', school: 'Example University', years: '2012 – 2016' }],
+    earlier: [],
+    education: [
+      { degree: 'Software Engineering / Computer Science', school: 'University', years: '2022 – Present' },
+    ],
   },
 
   // Leave as [] to hide this section.
   certifications: [
-    { name: 'AWS Certified Solutions Architect, Professional', issuer: 'AWS', year: '2024' },
-    { name: 'Certified Kubernetes Administrator (CKA)', issuer: 'CNCF', year: '2023' },
-    { name: 'HashiCorp Certified: Terraform Associate', issuer: 'HashiCorp', year: '2022' },
+    { name: 'AWS Certified Cloud Practitioner', issuer: 'AWS', year: '2024' },
   ],
 
   projects: [
     {
-      title: 'Self-service Kubernetes platform',
-      tagline: 'From ticket to cluster in 10 minutes.',
+      title: 'AI-Powered Full-Stack Platform',
+      tagline: 'Intelligent automation from frontend to cloud.',
       description:
-        'Built an internal platform so teams can create namespaces, pipelines, and dashboards on their own. Cut setup time from 3 days to 10 minutes.',
-      stack: ['EKS', 'Terraform', 'Argo CD', 'Backstage'],
-      status: 'In production',
-      link: { label: 'Read the write-up', href: 'https://example.com' },
+        'A comprehensive full-stack platform integrating generative AI workflows, scalable backend services, and automated cloud pipelines.',
+      stack: ['Next.js', 'FastAPI', 'Python', 'Docker', 'AWS'],
+      status: 'In development',
+      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     },
     {
-      title: 'On-prem to AWS migration',
-      tagline: '42 services. Zero downtime.',
-      description: 'Led the move of a 10-year-old monolith and its services to AWS. Saved about 30% on infrastructure cost.',
-      stack: ['AWS', 'Terraform', 'Docker', 'RDS'],
+      title: 'Cross-Platform Mobile Application',
+      tagline: 'Smooth, performant mobile experience.',
+      description:
+        'A responsive mobile app built with clean architecture, offline-first capabilities, and real-time backend synchronization.',
+      stack: ['React Native', 'TypeScript', 'Tailwind', 'Node.js'],
       status: 'Shipped',
-    },
-    {
-      title: 'Cost guardrails bot',
-      tagline: 'Catches waste before the bill does.',
-      description: 'A Slack bot that flags idle resources and oversized instances every morning.',
-      stack: ['Python', 'Lambda', 'Slack API'],
-      status: 'Open source',
-      link: { label: 'View on GitHub', href: 'https://github.com/your-username' },
-    },
-    {
-      title: 'Observability stack',
-      tagline: 'One place to see everything.',
-      description: 'Standardized metrics, logs, and alerts across 60 services. Mean time to detect dropped from 20 minutes to 3.',
-      stack: ['Prometheus', 'Grafana', 'Loki'],
-      status: 'In production',
+      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     },
   ],
 
@@ -196,22 +176,21 @@ const config: PortfolioConfig = {
     title: 'Proud *moments.*',
     subtitle: 'Keep scrolling.',
     items: [
-      { value: '40', unit: 'clusters', title: 'Running in production', detail: 'Across three regions, with GitOps for every one.' },
-      { value: '3', unit: 'min', title: 'Mean time to detect', detail: 'Down from 20 minutes after the observability rebuild.' },
-      { value: '30', unit: '%', title: 'Cloud cost saved', detail: 'In the first year after the AWS migration.' },
-      { value: '12', unit: 'mentees', title: 'Engineers mentored', detail: 'Four of them now lead their own platform teams.' },
-      { value: '1st', title: 'Conference talk', detail: 'Spoke about platform engineering at a local DevOps meetup.' },
+      { value: '4+', unit: 'Domains', title: 'Multi-disciplinary', detail: 'Covering Full-Stack, Mobile, DevOps, and Machine Learning.' },
+      { value: '99.9', unit: '%', title: 'Pipeline Reliability', detail: 'Automating tests, linting, and continuous delivery.' },
+      { value: '100', unit: '%', title: 'End-to-End Delivery', detail: 'From concept design and UX to API and cloud deployments.' },
+      { value: 'AI', title: 'Modern Workflows', detail: 'Integrating cutting-edge LLMs and computer vision models.' },
     ],
   },
 
   contact: {
     title: "Let's *talk.*",
-    text: 'Hiring for a platform or DevOps role? Or just want to talk Kubernetes? My inbox is open.',
-    email: 'you@example.com',
+    text: 'Interested in working together or hiring for a Full-Stack, Mobile, DevOps, or AI engineering role? My inbox is always open.',
+    email: 'sithumwickramanayake2003@gmail.com',
     links: [
-      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/your-profile' },
-      { label: 'GitHub', href: 'https://github.com/your-username' },
-      { label: 'Resume', href: 'media/resume.pdf' },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sithumwickramanayake/' },
+      { label: 'GitHub', href: 'https://github.com/Sithum-Bimsara' },
+      { label: 'Email', href: 'mailto:sithumwickramanayake2003@gmail.com' },
     ],
   },
 };
