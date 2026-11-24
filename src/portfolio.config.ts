@@ -77,9 +77,10 @@ const config: PortfolioConfig = {
 
   skills: {
     title: 'Tools of the *trade.*',
-    subtitle: 'My periodic table across Full-Stack, Mobile, AI/ML, and DevOps. Hover any element.',
+    subtitle: 'My periodic table across Frontend, Backend, Mobile, AI/ML, DevOps, and Databases. Hover any element.',
     groups: [
-      { id: 'fullstack', label: 'Full-Stack' },
+      { id: 'frontend', label: 'Frontend' },
+      { id: 'backend', label: 'Backend' },
       { id: 'mobile', label: 'Mobile' },
       { id: 'ai', label: 'AI & ML' },
       { id: 'devops', label: 'DevOps & Cloud' },
@@ -87,35 +88,46 @@ const config: PortfolioConfig = {
     ],
     // symbol = 1 or 2 letters. group must match an id above. note is optional.
     elements: [
-      { symbol: 'Ts', name: 'TypeScript', group: 'fullstack', note: 'Type-safe scalable code.' },
-      { symbol: 'Js', name: 'JavaScript', group: 'fullstack' },
-      { symbol: 'Re', name: 'React', group: 'fullstack', note: 'Modern interactive UIs.' },
-      { symbol: 'Nx', name: 'Next.js', group: 'fullstack', note: 'Full-stack SSR and API routes.' },
-      { symbol: 'No', name: 'Node.js', group: 'fullstack' },
-      { symbol: 'Py', name: 'Python', group: 'fullstack', note: 'AI, scripting, and APIs.' },
-      { symbol: 'Fp', name: 'FastAPI', group: 'fullstack', note: 'High-performance Python APIs.' },
-      { symbol: 'Tl', name: 'Tailwind CSS', group: 'fullstack' },
+      // Frontend
+      { symbol: 'An', name: 'Angular', group: 'frontend', note: 'Component-based enterprise SPAs.' },
+      { symbol: 'Re', name: 'React', group: 'frontend', note: 'Modern interactive UIs.' },
+      { symbol: 'Nx', name: 'Next.js', group: 'frontend', note: 'Full-stack SSR and API routes.' },
+      { symbol: 'Ts', name: 'TypeScript', group: 'frontend', note: 'Type-safe scalable code.' },
+      { symbol: 'Tl', name: 'Tailwind CSS', group: 'frontend' },
 
+      // Backend
+      { symbol: 'No', name: 'Node.js', group: 'backend', note: 'Server-side JavaScript runtime.' },
+      { symbol: 'Ex', name: 'Express', group: 'backend', note: 'Lightweight REST APIs.' },
+      { symbol: 'Ns', name: 'NestJS', group: 'backend', note: 'Modular enterprise architecture.' },
+      { symbol: 'Sb', name: 'Spring Boot', group: 'backend', note: 'Enterprise Java microservices.' },
+      { symbol: 'Nt', name: '.NET', group: 'backend', note: 'High-performance Web APIs.' },
+      { symbol: 'Py', name: 'Python', group: 'backend', note: 'FastAPI, scripting, and APIs.' },
+
+      // Mobile
       { symbol: 'Fl', name: 'Flutter', group: 'mobile', note: 'Cross-platform mobile engineering.' },
       { symbol: 'Rn', name: 'React Native', group: 'mobile', note: 'Cross-platform mobile apps.' },
 
+      // AI & ML
       { symbol: 'Pt', name: 'PyTorch', group: 'ai', note: 'Model training and deep learning.' },
       { symbol: 'Tf', name: 'TensorFlow', group: 'ai' },
       { symbol: 'Lc', name: 'LangChain', group: 'ai', note: 'Building LLM applications.' },
       { symbol: 'Hf', name: 'Hugging Face', group: 'ai' },
       { symbol: 'Oa', name: 'OpenAI API', group: 'ai' },
 
-      { symbol: 'Aw', name: 'AWS', group: 'devops', note: 'Cloud architecture & compute.' },
-      { symbol: 'Dk', name: 'Docker', group: 'devops', note: 'Containerizing everything.' },
+      // DevOps & Cloud & Messaging
+      { symbol: 'Dk', name: 'Docker', group: 'devops', note: 'Containerizing services.' },
+      { symbol: 'Kf', name: 'Kafka', group: 'devops', note: 'Distributed event streaming.' },
+      { symbol: 'Nf', name: 'Nginx', group: 'devops', note: 'Reverse proxy and load balancing.' },
+      { symbol: 'Aw', name: 'AWS', group: 'devops', note: 'ECR, ECS, Lambda, compute.' },
       { symbol: 'K8', name: 'Kubernetes', group: 'devops' },
-      { symbol: 'Gh', name: 'GitHub Actions', group: 'devops', note: 'Automated CI/CD workflows.' },
-      { symbol: 'Nf', name: 'Nginx', group: 'devops' },
+      { symbol: 'Gh', name: 'GitHub Actions', group: 'devops', note: 'Automated CI/CD pipelines.' },
 
+      // Data & DB
       { symbol: 'My', name: 'MySQL', group: 'data', note: 'Relational database management.' },
       { symbol: 'Pg', name: 'PostgreSQL', group: 'data', note: 'Relational data modeling.' },
+      { symbol: 'Ms', name: 'SQL Server', group: 'data', note: 'Enterprise relational database.' },
       { symbol: 'Mg', name: 'MongoDB', group: 'data' },
       { symbol: 'Rd', name: 'Redis', group: 'data', note: 'Caching & message queues.' },
-      { symbol: 'Sq', name: 'SQLite', group: 'data' },
     ],
   },
 
