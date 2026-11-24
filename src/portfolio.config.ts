@@ -97,9 +97,7 @@ const config: PortfolioConfig = {
       { symbol: 'Tl', name: 'Tailwind CSS', group: 'fullstack' },
 
       { symbol: 'Rn', name: 'React Native', group: 'mobile', note: 'Cross-platform mobile apps.' },
-      { symbol: 'Fl', name: 'Flutter', group: 'mobile' },
-      { symbol: 'Kt', name: 'Kotlin', group: 'mobile' },
-      { symbol: 'Sw', name: 'Swift', group: 'mobile' },
+      { symbol: 'Fl', name: 'Flutter', group: 'mobile', note: 'Cross-platform mobile engineering.' },
 
       { symbol: 'Pt', name: 'PyTorch', group: 'ai', note: 'Model training and deep learning.' },
       { symbol: 'Tf', name: 'TensorFlow', group: 'ai' },
