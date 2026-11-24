@@ -214,7 +214,7 @@ export function Hero() {
           {hero.quickFacts.map((f) => (
             <div key={f.label}>
               <div className="text-3xl font-bold tracking-tight">{f.value}</div>
-              <div className="mt-0.5 max-w-[11rem] text-[13px] leading-snug text-muted">{f.label}</div>
+              <div className="mt-0.5 max-w-[15rem] text-[13px] leading-snug text-muted">{f.label}</div>
             </div>
           ))}
           {hero.video && (
