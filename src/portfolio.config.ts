@@ -120,29 +120,57 @@ const config: PortfolioConfig = {
     ],
   },
 
-  // Your work history. You can edit this when you add your detailed resume jobs.
+  // Your work history.
   experience: {
     title: 'Engineering *journey.*',
-    subtitle: 'Building systems from code to cloud.',
+    subtitle: 'From web and mobile applications to scalable cloud architectures.',
     jobs: [
       {
-        role: 'Full-Stack & AI/ML Engineer',
-        company: 'Independent / Projects',
-        location: 'Remote',
-        start: '2023',
+        role: 'Associate Software Engineer',
+        company: 'Suntec Solutions (Pvt) Ltd',
+        location: 'Sri Lanka',
+        start: '07/2026',
         end: 'Present',
-        summary: 'Architecting full-stack web and mobile apps, deploying AI models, and managing cloud infrastructure.',
+        summary: 'Developing multi-tenant accounting systems, companion mobile applications, and enterprise platforms.',
         highlights: [
-          'Developed modern web and cross-platform mobile applications with high-performance architectures.',
-          'Integrated generative AI and machine learning pipelines into live production products.',
-          'Automated CI/CD deployment workflows and containerized services with Docker and AWS.',
+          'Engineered a multi-tenant accounting system and published its companion mobile application to Google Play Store.',
+          'Built core business modules across payroll and e-commerce enterprise systems.',
+          'Containerized microservices with Docker and deployed to AWS ECS and ECR with Kafka event streaming.',
+          'Implemented new features, resolved critical bugs, and improved overall application performance.',
         ],
-        stack: ['React', 'TypeScript', 'Python', 'AWS', 'Docker', 'FastAPI'],
+        stack: ['Flutter', 'Angular', '.NET', 'SQL Server', 'AWS ECS', 'Kafka', 'Docker'],
+      },
+      {
+        role: 'Intern Software Engineer',
+        company: 'Fcode Labs (Pvt) Ltd',
+        location: 'Nugegoda, Sri Lanka',
+        start: '11/2025',
+        end: '05/2026',
+        summary: 'Built and maintained full-stack enterprise web applications and serverless services.',
+        highlights: [
+          'Contributed to the development and maintenance of enterprise web applications using React, TypeScript, Node.js, and REST APIs.',
+          'Designed relational database models and queries with PostgreSQL.',
+          'Implemented serverless backend workflows and cloud functions using AWS Lambda.',
+          'Collaborated closely in Agile teams through sprint planning, daily stand-ups, and thorough code reviews.',
+          'Utilized AI-assisted development tools (ChatGPT, GitHub Copilot) to accelerate debugging and development speed.',
+        ],
+        stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'AWS Lambda', 'REST APIs'],
       },
     ],
-    earlier: [],
+    earlier: [
+      { role: 'School Leaver Trainee', company: 'Bank of Ceylon (BOC)', years: '2021' },
+    ],
     education: [
-      { degree: 'Software Engineering / Computer Science', school: 'University', years: '2022 – Present' },
+      {
+        degree: 'BSc. Engineering (Hons) in Computer Science & Engineering (GPA 3.35)',
+        school: 'University of Moratuwa',
+        years: '2023 – Present',
+      },
+      {
+        degree: 'G.C.E. Advanced Level – Physical Science (3 As, District 31st)',
+        school: 'Maliyadeva College, Kurunegala',
+        years: '2021',
+      },
     ],
   },
 
