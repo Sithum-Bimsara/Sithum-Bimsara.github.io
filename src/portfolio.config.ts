@@ -117,11 +117,12 @@ const config: PortfolioConfig = {
 
       // DevOps & Cloud & Messaging
       { symbol: 'Dk', name: 'Docker', group: 'devops', note: 'Containerizing services.' },
+      { symbol: 'K8', name: 'Kubernetes', group: 'devops' },
       { symbol: 'Kf', name: 'Kafka', group: 'devops', note: 'Distributed event streaming.' },
       { symbol: 'Nf', name: 'Nginx', group: 'devops', note: 'Reverse proxy and load balancing.' },
       { symbol: 'Aw', name: 'AWS', group: 'devops', note: 'ECR, ECS, Lambda, compute.' },
-      { symbol: 'K8', name: 'Kubernetes', group: 'devops' },
       { symbol: 'Gh', name: 'GitHub Actions', group: 'devops', note: 'Automated CI/CD pipelines.' },
+      { symbol: 'Jk', name: 'Jenkins', group: 'devops', note: 'Continuous integration server.' },
 
       // Data & DB
       { symbol: 'My', name: 'MySQL', group: 'data', note: 'Relational database management.' },
