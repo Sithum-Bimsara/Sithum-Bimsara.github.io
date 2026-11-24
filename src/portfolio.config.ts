@@ -38,8 +38,8 @@ const config: PortfolioConfig = {
     primaryCta: { label: 'See my work', href: '#work' },
     secondaryCta: { label: 'Download resume', href: 'media/resume.pdf' },
     quickFacts: [
-      { value: '4-in-1', label: 'Web, Mobile, AI & Cloud' },
-      { value: 'End-to-End', label: 'From concept to production' },
+      { value: 'Full-Stack', label: 'Web & mobile applications' },
+      { value: 'End-to-End', label: 'From concept to cloud deployment' },
     ],
   },
 
