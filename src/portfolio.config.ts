@@ -111,6 +111,7 @@ const config: PortfolioConfig = {
       { symbol: 'Gh', name: 'GitHub Actions', group: 'devops', note: 'Automated CI/CD workflows.' },
       { symbol: 'Nf', name: 'Nginx', group: 'devops' },
 
+      { symbol: 'My', name: 'MySQL', group: 'data', note: 'Relational database management.' },
       { symbol: 'Pg', name: 'PostgreSQL', group: 'data', note: 'Relational data modeling.' },
       { symbol: 'Mg', name: 'MongoDB', group: 'data' },
       { symbol: 'Rd', name: 'Redis', group: 'data', note: 'Caching & message queues.' },
