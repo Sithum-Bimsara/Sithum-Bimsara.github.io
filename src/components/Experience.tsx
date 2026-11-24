@@ -115,7 +115,7 @@ export function Experience() {
         <div className="mt-12 grid gap-10 md:grid-cols-2">
           {exp.earlier && exp.earlier.length > 0 && (
             <Reveal>
-              <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Earlier career</h3>
+              <h3 className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">Leadership & Earlier Roles</h3>
               <ul className="mt-4 divide-y divide-line">
                 {exp.earlier.map((e) => (
                   <li key={e.role + e.company} className="flex items-baseline justify-between gap-4 py-3">

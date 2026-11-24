@@ -49,7 +49,7 @@ const config: PortfolioConfig = {
     paragraphs: [
       'I bridge the gap between software engineering, mobile development, machine learning, and cloud infrastructure.',
       'From creating responsive web platforms and cross-platform mobile apps to fine-tuning AI workflows and automating deployment pipelines, I build reliable, production-ready software systems.',
-      'Passionate about continuous learning, modern developer tooling, and shipping high-impact products that solve real-world problems.',
+      'Beyond core engineering, I actively lead university and community initiatives — serving as Web Development Pillar Head for IESL JIY UIY 2026, Event Logistics Lead for MoraSpirit Agera, and contributing to flagship tech events like Codejam by CSE, SLIoT, and Sakura (CSE40).',
     ],
     buttons: [
       { label: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/sithumwickramanayake/' },
@@ -102,7 +102,7 @@ const config: PortfolioConfig = {
       { symbol: 'Ns', name: 'NestJS', group: 'backend', note: 'Modular enterprise architecture.' },
       { symbol: 'Sb', name: 'Spring Boot', group: 'backend', note: 'Enterprise Java microservices.' },
       { symbol: 'Nt', name: '.NET', group: 'backend', note: 'High-performance Web APIs.' },
-      { symbol: 'Py', name: 'Python', group: 'backend', note: 'FastAPI, scripting, and APIs.' },
+      { symbol: 'Py', name: '', group: 'backend', note: 'FastAPI, scripting, and APIs.' },
       { symbol: 'Ph', name: 'PHP', group: 'backend', note: 'Server-side web scripting.' },
       { symbol: 'La', name: 'Laravel', group: 'backend', note: 'MVC web application framework.' },
 
@@ -173,6 +173,9 @@ const config: PortfolioConfig = {
       },
     ],
     earlier: [
+      { role: 'Web Development Pillar Head', company: 'IESL JIY UIY', years: '2026' },
+      { role: 'Event Logistics Lead (Agera)', company: 'MoraSpirit Special Projects', years: '2025 – 2026' },
+      { role: 'Selection Team & Organizing Member', company: 'SLIoT, Sakura (CSE40), Codejam by CSE', years: '2024 – 2025' },
       { role: 'School Leaver Trainee', company: 'Bank of Ceylon (BOC)', years: '2021' },
     ],
     education: [
@@ -217,12 +220,13 @@ const config: PortfolioConfig = {
 
   moments: {
     title: 'Proud *moments.*',
-    subtitle: 'Keep scrolling.',
+    subtitle: 'Leadership, teamwork, and engineering milestones.',
     items: [
-      { value: '4+', unit: 'Domains', title: 'Multi-disciplinary', detail: 'Covering Full-Stack, Mobile, DevOps, and Machine Learning.' },
-      { value: '99.9', unit: '%', title: 'Pipeline Reliability', detail: 'Automating tests, linting, and continuous delivery.' },
-      { value: '100', unit: '%', title: 'End-to-End Delivery', detail: 'From concept design and UX to API and cloud deployments.' },
-      { value: 'AI', title: 'Modern Workflows', detail: 'Integrating cutting-edge LLMs and computer vision models.' },
+      { value: 'Pillar', unit: 'Head', title: 'Web Development Lead', detail: 'Led the Web Development Pillar for IESL JIY UIY 2026.' },
+      { value: 'Logistics', unit: 'Lead', title: 'MoraSpirit Special Projects', detail: 'Headed event logistics for MoraSpirit Agera, coordinating execution across teams.' },
+      { value: '4+', unit: 'Events', title: 'Community & Teamwork', detail: 'Contributed to SLIoT Selection Team, MoraSpirit, Sakura (CSE40 Celebration), and Codejam by CSE.' },
+      { value: 'GPA', unit: '3.35', title: 'Academic Excellence', detail: 'BSc Engineering (Hons) in Computer Science & Engineering at University of Moratuwa.' },
+      { value: '31st', unit: 'Rank', title: 'District Rank (A/L)', detail: '3 As (Distinction) in Physical Science at G.C.E. Advanced Level Examination.' },
     ],
   },
 
