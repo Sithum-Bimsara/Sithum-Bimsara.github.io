@@ -102,7 +102,7 @@ const config: PortfolioConfig = {
       { symbol: 'Ns', name: 'NestJS', group: 'backend', note: 'Modular enterprise architecture.' },
       { symbol: 'Sb', name: 'Spring Boot', group: 'backend', note: 'Enterprise Java microservices.' },
       { symbol: 'Nt', name: '.NET', group: 'backend', note: 'High-performance Web APIs.' },
-      { symbol: 'Py', name: '', group: 'backend', note: 'FastAPI, scripting, and APIs.' },
+      { symbol: 'Fa', name: 'FastAPI', group: 'backend', note: 'FastAPI, scripting, and APIs.' },
       { symbol: 'Ph', name: 'PHP', group: 'backend', note: 'Server-side web scripting.' },
       { symbol: 'La', name: 'Laravel', group: 'backend', note: 'MVC web application framework.' },
 
@@ -199,6 +199,15 @@ const config: PortfolioConfig = {
 
   projects: [
     {
+      title: 'Devthon 3.0 Award-Winning Web Platform',
+      tagline: '2nd Runner-Up out of 200+ teams from 22 universities.',
+      description:
+        'Architected and delivered an innovative, full-featured web application under high-intensity competition constraints, focusing on technical depth, teamwork, and usability.',
+      stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind'],
+      status: '2nd Runner-Up',
+      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
+    },
+    {
       title: 'AI-Powered Full-Stack Platform',
       tagline: 'Intelligent automation from frontend to cloud.',
       description:
@@ -222,6 +231,12 @@ const config: PortfolioConfig = {
     title: 'Proud *moments.*',
     subtitle: 'Leadership, teamwork, and engineering milestones.',
     items: [
+      {
+        value: '2nd',
+        unit: 'Runner-Up',
+        title: 'Devthon 3.0 National Hackathon',
+        detail: 'Awarded 2nd Runner-Up among 200+ teams across 22 universities in a national web development competition (Feb–Mar 2026).',
+      },
       { value: 'Pillar', unit: 'Head', title: 'Web Development Lead', detail: 'Led the Web Development Pillar for IESL JIY UIY 2026.' },
       { value: 'Logistics', unit: 'Lead', title: 'MoraSpirit Special Projects', detail: 'Headed event logistics for MoraSpirit Agera, coordinating execution across teams.' },
       { value: '4+', unit: 'Events', title: 'Community & Teamwork', detail: 'Contributed to SLIoT Selection Team, MoraSpirit, Sakura (CSE40 Celebration), and Codejam by CSE.' },
