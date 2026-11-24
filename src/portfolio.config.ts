@@ -103,6 +103,8 @@ const config: PortfolioConfig = {
       { symbol: 'Sb', name: 'Spring Boot', group: 'backend', note: 'Enterprise Java microservices.' },
       { symbol: 'Nt', name: '.NET', group: 'backend', note: 'High-performance Web APIs.' },
       { symbol: 'Py', name: 'Python', group: 'backend', note: 'FastAPI, scripting, and APIs.' },
+      { symbol: 'Ph', name: 'PHP', group: 'backend', note: 'Server-side web scripting.' },
+      { symbol: 'La', name: 'Laravel', group: 'backend', note: 'MVC web application framework.' },
 
       // Mobile
       { symbol: 'Fl', name: 'Flutter', group: 'mobile', note: 'Cross-platform mobile engineering.' },
