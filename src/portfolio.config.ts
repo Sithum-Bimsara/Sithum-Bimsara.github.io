@@ -32,8 +32,8 @@ const config: PortfolioConfig = {
     // Your animated hero. Full guide: README, "Create your animated hero".
     // Path 1 (image only): video: '', poster: 'media/hero.jpg'
     // Path 2 (talking video): video: 'media/hero.mp4', poster: 'media/hero.jpg'
-    video: '',
-    poster: '',
+    video: 'media/hero.mp4',
+    poster: 'media/hero.jpg',
     // Optional: the same video with a transparent background (.webm) so your name shows around you.
     videoTransparent: '',
     posterTransparent: '',
