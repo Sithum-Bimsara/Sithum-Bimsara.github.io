@@ -105,6 +105,7 @@ export type Project = {
   description: string;
   stack: string[];
   status: string;
+  image?: string;
   link?: Link;
 };
 

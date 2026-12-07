@@ -1,5 +1,5 @@
 import config from '../portfolio.config';
-import { linkProps, Reveal, Rich, SectionLabel, sectionIndex } from '../lib';
+import { asset, linkProps, Reveal, Rich, SectionLabel, sectionIndex } from '../lib';
 
 export function Certifications() {
   if (!config.certifications.length) return null;
@@ -62,6 +62,16 @@ export function Work() {
                   {p.title}
                 </h3>
                 <p className="serif-accent mt-1 text-xl text-muted">{p.tagline}</p>
+                {p.image && (
+                  <div className="mt-5 overflow-hidden rounded-2xl border border-line bg-paper">
+                    <img
+                      src={asset(p.image)}
+                      alt={p.title}
+                      loading="lazy"
+                      className="aspect-[16/9] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+                    />
+                  </div>
+                )}
                 <p className="mt-4 leading-relaxed text-muted">{p.description}</p>
                 <div className="mt-6 flex flex-wrap gap-2">
                   {p.stack.map((s) => (

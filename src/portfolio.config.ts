@@ -199,31 +199,75 @@ const config: PortfolioConfig = {
 
   projects: [
     {
-      title: 'Devthon 3.0 Award-Winning Web Platform',
-      tagline: '2nd Runner-Up out of 200+ teams from 22 universities.',
+      title: 'CI-Insights',
+      tagline: 'Enterprise CI/CD intelligence & observability platform.',
       description:
-        'Architected and delivered an innovative, full-featured web application under high-intensity competition constraints, focusing on technical depth, teamwork, and usability.',
-      stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind'],
-      status: '2nd Runner-Up',
-      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
-    },
-    {
-      title: 'AI-Powered Full-Stack Platform',
-      tagline: 'Intelligent automation from frontend to cloud.',
-      description:
-        'A comprehensive full-stack platform integrating generative AI workflows, scalable backend services, and automated cloud pipelines.',
-      stack: ['Next.js', 'FastAPI', 'Python', 'Docker', 'AWS'],
-      status: 'In development',
-      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
-    },
-    {
-      title: 'Cross-Platform Mobile Application',
-      tagline: 'Smooth, performant mobile experience.',
-      description:
-        'A responsive mobile app built with clean architecture, offline-first capabilities, and real-time backend synchronization.',
-      stack: ['React Native', 'TypeScript', 'Tailwind', 'Node.js'],
+        'A Turborepo monorepo centralizing GitHub Actions and Jenkins pipeline telemetry with Gemini 2.5 Flash security audits, DORA health dashboards, and OpenSearch log analytics.',
+      stack: ['Next.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'OpenSearch', 'Gemini AI'],
       status: 'Shipped',
-      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
+      link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/CI-Insights' },
+    },
+    {
+      title: 'Agentic AI Suite',
+      tagline: 'Multi-agent orchestration for web and financial intelligence.',
+      description:
+        'A multi-agent AI system built with Phidata and Groq LPU that coordinates specialized Web and Finance agents for real-time market insights, analyst summaries, and interactive Playground sessions.',
+      stack: ['Python', 'Phidata', 'Groq LPU', 'Llama 3', 'YFinance'],
+      status: 'Shipped',
+      image: 'media/projects/agentic-ai.png',
+      link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/Agentic-AI-Suite' },
+    },
+    {
+      title: 'Advanced RAG with Groq & Open-Source LLMs',
+      tagline: 'Ultra-fast document Q&A with zero proprietary API cost.',
+      description:
+        'A Retrieval-Augmented Generation pipeline powered by LangChain, FAISS vector search, Ollama embeddings, and Groq LPU inference with an interactive Streamlit interface.',
+      stack: ['Python', 'LangChain', 'Groq', 'Ollama', 'FAISS', 'Streamlit'],
+      status: 'Shipped',
+      link: {
+        label: 'View on GitHub',
+        href: 'https://github.com/Sithum-Bimsara/Advanced-RAG-with-Open-Source-LLMs-and-Groq',
+      },
+    },
+    {
+      title: 'LangChain Dual-LLM Chatbot',
+      tagline: 'Conversational AI switching between cloud and local models.',
+      description:
+        'An interactive Streamlit chatbot supporting both OpenAI GPT-3.5 and local Ollama Llama 3.2 inference through modular LangChain prompt pipelines.',
+      stack: ['Python', 'LangChain', 'OpenAI', 'Ollama', 'Streamlit'],
+      status: 'Shipped',
+      link: {
+        label: 'View on GitHub',
+        href: 'https://github.com/Sithum-Bimsara/LangChain-Chatbot-with-OpenAI-and-Ollama-LLMs',
+      },
+    },
+    {
+      title: 'RPAL Compiler & CSE Machine',
+      tagline: 'Lexical analyzer, AST parser, standardizer, and runtime.',
+      description:
+        'A complete compiler and Control Stack Environment (CSE) evaluator for the functional RPAL language, supporting AST/ST inspection and program execution in Java.',
+      stack: ['Java', 'Compiler Design', 'AST', 'CSE Machine'],
+      status: 'Shipped',
+      link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/lex-analyzer-parser' },
+    },
+    {
+      title: 'PixelBlend',
+      tagline: 'Java image processing engine with undo/redo and CLI.',
+      description:
+        'A desktop and CLI image filtering application implementing grayscale, brightness, Gaussian/motion/box blur, emboss, sharpen, and Laplacian edge-detection kernels with full undo/redo history.',
+      stack: ['Java', 'Gradle', 'Image Processing', 'CLI'],
+      status: 'Shipped',
+      link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/PixelBlend' },
+    },
+    {
+      title: 'Monster Chase',
+      tagline: '2D survival game built in Unity and C#.',
+      description:
+        'An end-to-end 2D survival game featuring character selection, enemy chase AI, smooth camera follow, and custom Main Menu and Gameplay scenes exported as a standalone Windows build.',
+      stack: ['Unity', 'C#', '2D Physics', 'Game UI'],
+      status: 'Shipped',
+      image: 'media/projects/monster-chase.png',
+      link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/Monster-Chase-Unity' },
     },
   ],
 
