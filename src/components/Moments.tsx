@@ -8,8 +8,9 @@ const { moments } = config;
 const index = sectionIndex('moments');
 
 function Card({ m, i }: { m: Moment; i: number }) {
+  const isLongValue = m.value.length > 4;
   return (
-    <div className="flex h-[360px] w-[78vw] shrink-0 snap-start flex-col justify-between rounded-3xl border border-line bg-card p-6 sm:w-[340px] md:h-[440px] md:w-[400px] md:p-8">
+    <div className="flex h-[360px] w-[78vw] shrink-0 snap-start flex-col justify-between overflow-hidden rounded-3xl border border-line bg-card p-6 sm:w-[340px] md:h-[440px] md:w-[400px] md:p-8">
       <div className="flex items-center justify-between font-mono text-[11px] text-muted">
         <span>{String(i + 1).padStart(2, '0')}</span>
         <span className="h-1.5 w-1.5 rounded-full bg-accent" />
@@ -25,16 +26,20 @@ function Card({ m, i }: { m: Moment; i: number }) {
         </div>
       )}
       <div>
-        <div className="flex items-baseline gap-2">
+        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
           <span
             className={`font-bold leading-none tracking-[-0.05em] ${
-              m.image ? 'text-3xl md:text-4xl' : 'text-[clamp(4rem,9vw,6.5rem)]'
+              m.image
+                ? 'text-3xl md:text-4xl'
+                : isLongValue
+                  ? 'text-[clamp(2.6rem,5.5vw,4rem)]'
+                  : 'text-[clamp(4rem,9vw,6.5rem)]'
             }`}
           >
             {m.value}
           </span>
           {m.unit && (
-            <span className={`serif-accent text-muted ${m.image ? 'text-xl md:text-2xl' : 'text-3xl'}`}>
+            <span className={`serif-accent text-muted ${m.image ? 'text-xl md:text-2xl' : 'text-2xl md:text-3xl'}`}>
               {m.unit}
             </span>
           )}
