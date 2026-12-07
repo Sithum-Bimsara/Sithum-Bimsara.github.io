@@ -214,6 +214,14 @@ const config: PortfolioConfig = {
       ],
       stack: ['React', 'Flutter', 'Spring Boot', 'Kafka', 'gRPC', 'Socket.IO', 'PostgreSQL', 'MongoDB', 'Redis', 'AWS ECS'],
       status: 'Live',
+      images: [
+        'media/projects/meet-me-maldives/01-hero.png',
+        'media/projects/meet-me-maldives/02-deal-detail.png',
+        'media/projects/meet-me-maldives/03-itinerary-lock.png',
+        'media/projects/meet-me-maldives/04-destination.png',
+        'media/projects/meet-me-maldives/05-merchant-deals.jpeg',
+        'media/projects/meet-me-maldives/06-promotions.png',
+      ],
       link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     },
     {
