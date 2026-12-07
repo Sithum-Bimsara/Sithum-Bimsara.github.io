@@ -236,7 +236,14 @@ const config: PortfolioConfig = {
         'A Turborepo monorepo centralizing GitHub Actions and Jenkins pipeline telemetry with Gemini 2.5 Flash security audits, DORA health dashboards, and OpenSearch log analytics.',
       stack: ['Next.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'OpenSearch', 'Gemini AI'],
       status: 'Shipped',
-      image: 'media/projects/ci-insights.jpeg',
+      images: [
+        'media/projects/ci-insights/01-overview.jpeg',
+        'media/projects/ci-insights/02-projects.jpeg',
+        'media/projects/ci-insights/03-integrations.jpeg',
+        'media/projects/ci-insights/04-run-explorer.jpeg',
+        'media/projects/ci-insights/05-security.jpeg',
+        'media/projects/ci-insights/06-academy.jpeg',
+      ],
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/CI-Insights' },
     },
     {
@@ -298,7 +305,10 @@ const config: PortfolioConfig = {
         'An end-to-end 2D survival game featuring character selection, enemy chase AI, smooth camera follow, and custom Main Menu and Gameplay scenes exported as a standalone Windows build.',
       stack: ['Unity', 'C#', '2D Physics', 'Game UI'],
       status: 'Shipped',
-      image: 'media/projects/monster-chase.png',
+      images: [
+        'media/projects/monster-chase.png',
+        'media/projects/monster-chase-menu.png',
+      ],
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/Monster-Chase-Unity' },
     },
   ],

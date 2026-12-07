@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import config from '../portfolio.config';
 import { asset, linkProps, Reveal, Rich, SectionLabel, sectionIndex } from '../lib';
 
@@ -33,6 +34,64 @@ export function Certifications() {
   );
 }
 
+function ProjectGallery({ title, images }: { title: string; images: string[] }) {
+  const [expanded, setExpanded] = useState(false);
+  const [active, setActive] = useState(0);
+
+  return (
+    <div className="mt-5">
+      <div className="overflow-hidden rounded-2xl border border-line bg-paper">
+        <img
+          src={asset(images[active])}
+          alt={`${title} screenshot ${active + 1}`}
+          loading="lazy"
+          className="aspect-[16/9] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+        />
+      </div>
+
+      {images.length > 1 && (
+        <div className="mt-2.5">
+          <button
+            type="button"
+            onClick={() => setExpanded((v) => !v)}
+            aria-expanded={expanded}
+            className="inline-flex items-center gap-2 rounded-full border border-line bg-paper px-3 py-1 font-mono text-[11px] text-muted transition-colors hover:border-ink hover:text-ink"
+          >
+            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+            {expanded ? 'Hide gallery' : `View gallery (${images.length})`}
+            <span aria-hidden="true">{expanded ? '↑' : '↓'}</span>
+          </button>
+
+          {expanded && (
+            <div className="mt-2.5 grid grid-cols-3 gap-2">
+              {images.map((src, idx) => (
+                <button
+                  key={src}
+                  type="button"
+                  onClick={() => setActive(idx)}
+                  aria-label={`View ${title} screenshot ${idx + 1}`}
+                  className={`overflow-hidden rounded-xl border transition-all ${
+                    idx === active
+                      ? 'border-ink ring-1 ring-ink'
+                      : 'border-line opacity-75 hover:opacity-100'
+                  }`}
+                >
+                  <img
+                    src={asset(src)}
+                    alt={`${title} thumbnail ${idx + 1}`}
+                    loading="lazy"
+                    className="aspect-[16/9] w-full object-cover object-top"
+                  />
+                </button>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function Work() {
   return (
     <section id="work" className="section-pad py-24 md:py-32">
@@ -44,13 +103,10 @@ export function Work() {
       </Reveal>
       <div className="mt-12 grid gap-4 md:grid-cols-2">
         {config.projects.map((p, i) => {
-          const Wrapper = p.link ? 'a' : 'div';
+          const gallery = p.images?.length ? p.images : p.image ? [p.image] : [];
           return (
             <Reveal key={p.title} delay={0.06 * (i % 2)}>
-              <Wrapper
-                {...(p.link ? linkProps(p.link.href) : {})}
-                className="group flex h-full flex-col rounded-3xl border border-line bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-ink hover:shadow-[0_24px_50px_-24px_rgba(0,0,0,0.25)] md:p-8"
-              >
+              <div className="group flex h-full flex-col rounded-3xl border border-line bg-card p-6 transition-all duration-300 hover:-translate-y-1 hover:border-ink hover:shadow-[0_24px_50px_-24px_rgba(0,0,0,0.25)] md:p-8">
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-[11px] text-muted">{String(i + 1).padStart(2, '0')}</span>
                   <span className="flex items-center gap-1.5 rounded-full border border-line px-3 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-muted">
@@ -62,16 +118,7 @@ export function Work() {
                   {p.title}
                 </h3>
                 <p className="serif-accent mt-1 text-xl text-muted">{p.tagline}</p>
-                {p.image && (
-                  <div className="mt-5 overflow-hidden rounded-2xl border border-line bg-paper">
-                    <img
-                      src={asset(p.image)}
-                      alt={p.title}
-                      loading="lazy"
-                      className="aspect-[16/9] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-                    />
-                  </div>
-                )}
+                {gallery.length > 0 && <ProjectGallery title={p.title} images={gallery} />}
                 <p className="mt-4 leading-relaxed text-muted">{p.description}</p>
                 <div className="mt-6 flex flex-wrap gap-2">
                   {p.stack.map((s) => (
@@ -81,12 +128,15 @@ export function Work() {
                   ))}
                 </div>
                 {p.link && (
-                  <span className="mt-auto flex items-center gap-2 pt-8 text-sm font-semibold">
+                  <a
+                    {...linkProps(p.link.href)}
+                    className="mt-auto flex items-center gap-2 pt-8 text-sm font-semibold transition-colors hover:text-accent"
+                  >
                     {p.link.label}
                     <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
-                  </span>
+                  </a>
                 )}
-              </Wrapper>
+              </div>
             </Reveal>
           );
         })}
