@@ -103,6 +103,7 @@ export type Project = {
   title: string;
   tagline: string;
   description: string;
+  highlights?: string[];
   stack: string[];
   status: string;
   image?: string;

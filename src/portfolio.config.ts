@@ -206,8 +206,13 @@ const config: PortfolioConfig = {
       title: 'Meet Me Maldives',
       tagline: '8-microservice tourism marketplace with gRPC, Kafka, and Saga orchestration.',
       description:
-        'Connects travelers, local merchants, and content creators with temporary inventory/price-lock mechanisms, BML payment processing (USD/MVR), real-time Socket.IO chat, and Jenkins CI/CD to AWS ECS Fargate.',
-      stack: ['React', 'Flutter', 'Spring Boot', 'Kafka', 'gRPC', 'AWS ECS'],
+        'A production-grade distributed tourism marketplace connecting travelers, local merchants, and content creators across web and mobile.',
+      highlights: [
+        'Architected 8 Spring Boot microservices communicating via gRPC and Kafka with Saga orchestration for distributed transactions.',
+        'Engineered temporary inventory & price-lock mechanisms, BML payment gateway integration (USD/MVR), and real-time Socket.IO merchant chat.',
+        'Automated CI/CD with Jenkins and deployed across AWS (VPC, ECS Fargate, ECR, ALB, RDS, S3, CloudFront, Route 53, IAM).',
+      ],
+      stack: ['React', 'Flutter', 'Spring Boot', 'Kafka', 'gRPC', 'Socket.IO', 'PostgreSQL', 'MongoDB', 'Redis', 'AWS ECS'],
       status: 'Live',
       link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     },
@@ -215,8 +220,13 @@ const config: PortfolioConfig = {
       title: 'AIOps Incident Analysis Platform on AWS',
       tagline: 'AI-powered root-cause analysis with Amazon Bedrock, EKS, and ArgoCD.',
       description:
-        'Automated incident assistant analyzing CloudWatch logs, Prometheus metrics, and EKS pod health via Bedrock Agents and Lambda tools, backed by Terraform IaC, GitHub Actions CI, and ArgoCD GitOps.',
-      stack: ['Python', 'Terraform', 'Kubernetes', 'ArgoCD', 'Prometheus', 'AWS Bedrock'],
+        'An automated cloud-native incident diagnostics platform that investigates Kubernetes and microservice failures using generative AI.',
+      highlights: [
+        'Built an AI incident assistant using Amazon Bedrock Agents and AWS Lambda tools to correlate CloudWatch logs, Prometheus metrics, and EKS pod health.',
+        'Provisioned AWS infrastructure (VPC, EKS, ECR, IAM) with Terraform and configured GitHub Actions CI + ArgoCD GitOps delivery.',
+        'Set up Prometheus–Grafana observability dashboards and Fluent Bit log shipping, validated on a Node.js/React microservices e-commerce app.',
+      ],
+      stack: ['Python', 'Terraform', 'Kubernetes', 'Helm', 'ArgoCD', 'Prometheus', 'Grafana', 'AWS EKS', 'AWS Bedrock'],
       status: 'Shipped',
       link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     },
@@ -224,7 +234,11 @@ const config: PortfolioConfig = {
       title: 'Hierarchical Time Series Forecasting',
       tagline: 'Robust deep learning model for probabilistic forecasting (Final Year Project).',
       description:
-        'Develops a learnable distributional forecasting mechanism capturing skewness, heavy tails, and multimodal uncertainty alongside an end-to-end error-correction branch for correlated time series.',
+        'Research and implementation of a robust probabilistic deep learning architecture for interconnected hierarchical time series.',
+      highlights: [
+        'Investigating probabilistic forecasting methods capable of handling non-Gaussian distributions, skewness, heavy tails, and multimodal uncertainty.',
+        'Developing a learnable distributional forecasting head paired with an end-to-end error-correction branch to preserve long-term equilibrium across series.',
+      ],
       stack: ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Pytest'],
       status: 'In progress',
       link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
@@ -233,8 +247,13 @@ const config: PortfolioConfig = {
       title: 'CI-Insights',
       tagline: 'Enterprise CI/CD intelligence & observability platform.',
       description:
-        'A Turborepo monorepo centralizing GitHub Actions and Jenkins pipeline telemetry with Gemini 2.5 Flash security audits, DORA health dashboards, and OpenSearch log analytics.',
-      stack: ['Next.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'OpenSearch', 'Gemini AI'],
+        'A Turborepo full-stack monorepo unifying GitHub Actions and Jenkins telemetry into an AI-assisted DevSecOps observability hub.',
+      highlights: [
+        'Integrated Gemini 2.5 Flash for automated YAML workflow security audits, predictive caching optimizations, and root-cause failure diagnostics.',
+        'Built a DORA-aligned health dashboard, SVG pipeline dependency & stage reconstruction graph explorer, and OpenSearch-backed log search.',
+        'Engineered a custom Java Jenkins plugin alongside a GitHub App ingestion gateway and a built-in DevSecOps Learning Hub.',
+      ],
+      stack: ['Next.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'OpenSearch', 'Jenkins Plugin', 'Gemini AI'],
       status: 'Shipped',
       images: [
         'media/projects/ci-insights/01-overview.jpeg',
@@ -250,8 +269,12 @@ const config: PortfolioConfig = {
       title: 'Agentic AI Suite',
       tagline: 'Multi-agent orchestration for web and financial intelligence.',
       description:
-        'A multi-agent AI system built with Phidata and Groq LPU that coordinates specialized Web and Finance agents for real-time market insights, analyst summaries, and interactive Playground sessions.',
-      stack: ['Python', 'Phidata', 'Groq LPU', 'Llama 3', 'YFinance'],
+        'A multi-agent AI application built on Phidata and Groq LPU that coordinates specialized agents to answer live web and market research queries.',
+      highlights: [
+        'Orchestrated a Web Search Agent (DuckDuckGo) and a Finance Agent (YFinance) with structured reasoning and source-cited outputs.',
+        'Leveraged Groq LPU inference with Llama 3 for low-latency responses across both CLI workflows and an interactive Phidata Playground UI.',
+      ],
+      stack: ['Python', 'Phidata', 'Groq LPU', 'Llama 3', 'YFinance', 'DuckDuckGo'],
       status: 'Shipped',
       image: 'media/projects/agentic-ai.png',
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/Agentic-AI-Suite' },
@@ -260,7 +283,11 @@ const config: PortfolioConfig = {
       title: 'Advanced RAG with Groq & Open-Source LLMs',
       tagline: 'Ultra-fast document Q&A with zero proprietary API cost.',
       description:
-        'A Retrieval-Augmented Generation pipeline powered by LangChain, FAISS vector search, Ollama embeddings, and Groq LPU inference with an interactive Streamlit interface.',
+        'A Retrieval-Augmented Generation pipeline combining local vector embeddings with Groq LPU inference for fast, cost-free document Q&A.',
+      highlights: [
+        'Implemented web document ingestion with WebBaseLoader, chunking via RecursiveCharacterTextSplitter, and similarity retrieval using FAISS + Ollama embeddings.',
+        'Built an interactive Streamlit interface streaming context-grounded answers through LangChain retrieval chains.',
+      ],
       stack: ['Python', 'LangChain', 'Groq', 'Ollama', 'FAISS', 'Streamlit'],
       status: 'Shipped',
       link: {
@@ -272,8 +299,12 @@ const config: PortfolioConfig = {
       title: 'LangChain Dual-LLM Chatbot',
       tagline: 'Conversational AI switching between cloud and local models.',
       description:
-        'An interactive Streamlit chatbot supporting both OpenAI GPT-3.5 and local Ollama Llama 3.2 inference through modular LangChain prompt pipelines.',
-      stack: ['Python', 'LangChain', 'OpenAI', 'Ollama', 'Streamlit'],
+        'A modular Streamlit chatbot demonstrating seamless switching between cloud-hosted OpenAI GPT-3.5 and locally hosted Ollama Llama 3.2.',
+      highlights: [
+        'Built separate OpenAI (`app.py`) and local Ollama (`localama.py`) pipelines sharing structured LangChain ChatPromptTemplate chains.',
+        'Designed for privacy-conscious local inference without external API costs when running on Ollama.',
+      ],
+      stack: ['Python', 'LangChain', 'OpenAI', 'Ollama', 'Llama 3.2', 'Streamlit'],
       status: 'Shipped',
       link: {
         label: 'View on GitHub',
@@ -284,8 +315,12 @@ const config: PortfolioConfig = {
       title: 'RPAL Compiler & CSE Machine',
       tagline: 'Lexical analyzer, AST parser, standardizer, and runtime.',
       description:
-        'A complete compiler and Control Stack Environment (CSE) evaluator for the functional RPAL language, supporting AST/ST inspection and program execution in Java.',
-      stack: ['Java', 'Compiler Design', 'AST', 'CSE Machine'],
+        'A complete end-to-end compiler and functional runtime evaluator for the RPAL programming language, built in Java.',
+      highlights: [
+        'Implemented tokenization, recursive-descent parsing into an Abstract Syntax Tree (AST), and tree standardization into a Standardized Tree (ST).',
+        'Built the Control Stack Environment (CSE) machine supporting lambda closures, recursion, and CLI flags to inspect AST, ST, or final output.',
+      ],
+      stack: ['Java', 'Lexical Analysis', 'Parser', 'AST', 'CSE Machine'],
       status: 'Shipped',
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/lex-analyzer-parser' },
     },
@@ -293,8 +328,12 @@ const config: PortfolioConfig = {
       title: 'PixelBlend',
       tagline: 'Java image processing engine with undo/redo and CLI.',
       description:
-        'A desktop and CLI image filtering application implementing grayscale, brightness, Gaussian/motion/box blur, emboss, sharpen, and Laplacian edge-detection kernels with full undo/redo history.',
-      stack: ['Java', 'Gradle', 'Image Processing', 'CLI'],
+        'A Java-based image filtering and enhancement engine supporting multi-stage kernel pipelines with full undo/redo state management.',
+      highlights: [
+        'Implemented 8 pixel & convolution filters: Grayscale, Brightness, Box Blur, Gaussian Blur, Motion Blur, Emboss, Sharpen, and Laplacian Edge Detection.',
+        'Added command-line interface (CLI) support, chained multi-filter application on a single image, and Gradle-backed unit tests.',
+      ],
+      stack: ['Java', 'Gradle', 'Convolution Kernels', 'CLI', 'Unit Testing'],
       status: 'Shipped',
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/PixelBlend' },
     },
@@ -302,8 +341,12 @@ const config: PortfolioConfig = {
       title: 'Monster Chase',
       tagline: '2D survival game built in Unity and C#.',
       description:
-        'An end-to-end 2D survival game featuring character selection, enemy chase AI, smooth camera follow, and custom Main Menu and Gameplay scenes exported as a standalone Windows build.',
-      stack: ['Unity', 'C#', '2D Physics', 'Game UI'],
+        'An end-to-end 2D survival game built in Unity, covering gameplay programming, UI navigation, and standalone Windows build packaging.',
+      highlights: [
+        'Implemented player movement, character selection, active enemy chase AI, collision handling, and a smooth camera-follow system in C#.',
+        'Designed Main Menu and Gameplay scenes with interactive HUD controls and exported a playable 64-bit Windows build.',
+      ],
+      stack: ['Unity', 'C#', '2D Physics', 'Game AI', 'Game UI'],
       status: 'Shipped',
       images: [
         'media/projects/monster-chase.png',

@@ -120,6 +120,16 @@ export function Work() {
                 <p className="serif-accent mt-1 text-xl text-muted">{p.tagline}</p>
                 {gallery.length > 0 && <ProjectGallery title={p.title} images={gallery} />}
                 <p className="mt-4 leading-relaxed text-muted">{p.description}</p>
+                {p.highlights && p.highlights.length > 0 && (
+                  <ul className="mt-4 space-y-1.5 text-sm leading-relaxed text-muted">
+                    {p.highlights.map((item) => (
+                      <li key={item} className="flex gap-2.5">
+                        <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-accent" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                )}
                 <div className="mt-6 flex flex-wrap gap-2">
                   {p.stack.map((s) => (
                     <span key={s} className="rounded-full bg-paper px-3 py-1.5 text-[12px] font-medium">
