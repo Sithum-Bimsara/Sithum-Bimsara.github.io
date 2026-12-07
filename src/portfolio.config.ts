@@ -236,6 +236,7 @@ const config: PortfolioConfig = {
         'A Turborepo monorepo centralizing GitHub Actions and Jenkins pipeline telemetry with Gemini 2.5 Flash security audits, DORA health dashboards, and OpenSearch log analytics.',
       stack: ['Next.js', 'NestJS', 'TypeScript', 'PostgreSQL', 'OpenSearch', 'Gemini AI'],
       status: 'Shipped',
+      image: 'media/projects/ci-insights.jpeg',
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/CI-Insights' },
     },
     {
