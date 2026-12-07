@@ -194,7 +194,7 @@ const config: PortfolioConfig = {
 
   // Leave as [] to hide this section.
   certifications: [
-    { name: 'AWS Certified Cloud Practitioner', issuer: 'AWS', year: '2024' },
+    // { name: 'AWS Certified Cloud Practitioner', issuer: 'AWS', year: '2024' },
   ],
 
   projects: [
