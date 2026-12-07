@@ -276,7 +276,14 @@ const config: PortfolioConfig = {
       ],
       stack: ['Python', 'Phidata', 'Groq LPU', 'Llama 3', 'YFinance', 'DuckDuckGo'],
       status: 'Shipped',
-      image: 'media/projects/agentic-ai.png',
+      images: [
+        'media/projects/agentic-ai/01-playground-web.png',
+        'media/projects/agentic-ai/02-playground-finance.png',
+        'media/projects/agentic-ai/03-cli-finance-1.png',
+        'media/projects/agentic-ai/04-cli-finance-2.png',
+        'media/projects/agentic-ai/05-cli-web-1.png',
+        'media/projects/agentic-ai/06-cli-web-2.png',
+      ],
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/Agentic-AI-Suite' },
     },
     {
