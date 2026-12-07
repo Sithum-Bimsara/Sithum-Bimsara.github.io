@@ -47,9 +47,9 @@ const config: PortfolioConfig = {
   about: {
     greeting: "Hi, I'm *Sithum.*",
     paragraphs: [
-      'I bridge the gap between software engineering, mobile development, machine learning, and cloud infrastructure.',
-      'From creating responsive web platforms and cross-platform mobile apps to fine-tuning AI workflows and automating deployment pipelines, I build reliable, production-ready software systems.',
-      'Beyond core engineering, I actively lead university and community initiatives — serving as Web Development Pillar Head for IESL JIY UIY 2026, Event Logistics Lead for MoraSpirit Agera, and contributing to flagship tech events like Codejam by CSE, SLIoT, and Sakura (CSE40).',
+      'Passionate about designing and building scalable, intelligent, and reliable software systems—with a strong focus on distributed systems, cloud-native architectures, and Artificial Intelligence.',
+      'From multi-tenant enterprise platforms and cross-platform mobile apps to GitOps-driven Kubernetes infrastructure and deep learning research, I enjoy turning complex engineering problems into practical, production-ready solutions.',
+      'Beyond core engineering, I actively contribute to university and tech community initiatives—serving as Web Dev Pillar Head for IESL JIY UIY (2026), Special Project Pillar at MoraSpirit (2025), and Selection & Logistics Committee member for SLIoT and CSE40 Celebration.',
     ],
     buttons: [
       { label: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/sithumwickramanayake/' },
@@ -114,17 +114,23 @@ const config: PortfolioConfig = {
       { symbol: 'Pt', name: 'PyTorch', group: 'ai', note: 'Model training and deep learning.' },
       { symbol: 'Tf', name: 'TensorFlow', group: 'ai' },
       { symbol: 'Lc', name: 'LangChain', group: 'ai', note: 'Building LLM applications.' },
+      { symbol: 'Lg', name: 'LangGraph', group: 'ai', note: 'Stateful multi-agent workflows.' },
       { symbol: 'Hf', name: 'Hugging Face', group: 'ai' },
       { symbol: 'Oa', name: 'OpenAI API', group: 'ai' },
 
       // DevOps & Cloud & Messaging
       { symbol: 'Dk', name: 'Docker', group: 'devops', note: 'Containerizing services.' },
       { symbol: 'K8', name: 'Kubernetes', group: 'devops' },
+      { symbol: 'Tr', name: 'Terraform', group: 'devops', note: 'Infrastructure as Code on AWS.' },
+      { symbol: 'Ar', name: 'ArgoCD', group: 'devops', note: 'Declarative GitOps delivery.' },
+      { symbol: 'Pr', name: 'Prometheus', group: 'devops', note: 'Cluster & service metrics.' },
+      { symbol: 'Gr', name: 'Grafana', group: 'devops', note: 'Observability dashboards.' },
       { symbol: 'Kf', name: 'Kafka', group: 'devops', note: 'Distributed event streaming.' },
       { symbol: 'Nf', name: 'Nginx', group: 'devops', note: 'Reverse proxy and load balancing.' },
-      { symbol: 'Aw', name: 'AWS', group: 'devops', note: 'ECR, ECS, Lambda, compute.' },
+      { symbol: 'Aw', name: 'AWS', group: 'devops', note: 'EKS, ECS, Lambda, Bedrock.' },
       { symbol: 'Gh', name: 'GitHub Actions', group: 'devops', note: 'Automated CI/CD pipelines.' },
       { symbol: 'Jk', name: 'Jenkins', group: 'devops', note: 'Continuous integration server.' },
+      { symbol: 'Lx', name: 'Linux', group: 'devops', note: 'Server & container environments.' },
 
       // Data & DB
       { symbol: 'My', name: 'MySQL', group: 'data', note: 'Relational database management.' },
@@ -142,52 +148,46 @@ const config: PortfolioConfig = {
     jobs: [
       {
         role: 'Associate Software Engineer',
-        company: 'Suntec Solutions (Pvt) Ltd',
-        location: 'Rawathawaththa, Sri Lanka',
-        start: '07/2026',
+        company: 'Suntec Information Systems (Pvt) Ltd',
+        start: '06/2026',
         end: 'Present',
-        summary: 'Developing multi-tenant accounting systems, companion mobile applications, and enterprise platforms.',
+        summary: 'Developing multi-tenant Payroll & Employee Management platforms and Accounting ERP modules.',
         highlights: [
-          'Engineered a multi-tenant accounting system and published its companion mobile application to Google Play Store.',
-          'Built core business modules across payroll and e-commerce enterprise systems.',
-          'Containerized microservices with Docker and deployed to AWS ECS and ECR with Kafka event streaming.',
-          'Implemented new features, resolved critical bugs, and improved overall application performance.',
+          'Developed a multi-tenant Payroll & Employee Management Platform using .NET, Angular, SQL Server, and Flutter, with microservices deployed on a self-managed Kubernetes cluster with canary deployments and tenant-level data isolation.',
+          'Published the companion mobile application on the Google Play Store.',
+          'Contributed to developing and enhancing modules of an Accounting ERP, covering accounts receivable, accounts payable, bank reconciliation, and financial reporting.',
         ],
-        stack: ['Flutter', 'Angular', '.NET', 'SQL Server', 'AWS ECS', 'Kafka', 'Docker'],
+        stack: ['.NET', 'Angular', 'Flutter', 'SQL Server', 'Kubernetes'],
       },
       {
         role: 'Intern Software Engineer',
         company: 'Fcode Labs (Pvt) Ltd',
-        location: 'Nugegoda, Sri Lanka',
         start: '11/2025',
         end: '05/2026',
-        summary: 'Built and maintained full-stack enterprise web applications and serverless services.',
+        summary: 'Built full-stack enterprise web features, REST APIs, and automated test suites.',
         highlights: [
-          'Contributed to the development and maintenance of enterprise web applications using React, TypeScript, Node.js, and REST APIs.',
-          'Designed relational database models and queries with PostgreSQL.',
-          'Implemented serverless backend workflows and cloud functions using AWS Lambda.',
-          'Collaborated closely in Agile teams through sprint planning, daily stand-ups, and thorough code reviews.',
-          'Utilized AI-assisted development tools (ChatGPT, GitHub Copilot) to accelerate debugging and development speed.',
+          'Contributed to both frontend and backend development of an enterprise web application, building React and TypeScript interfaces, Express.js REST APIs, and Prisma-powered PostgreSQL services.',
+          'Wrote automated tests with Jest and Supertest, resolved bugs, and worked in an Agile team through sprint planning and code reviews.',
         ],
-        stack: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'AWS Lambda', 'REST APIs'],
+        stack: ['React', 'TypeScript', 'Express.js', 'Prisma', 'PostgreSQL', 'Jest'],
       },
     ],
     earlier: [
-      { role: 'Web Development Pillar Head', company: 'IESL JIY UIY', years: '2026' },
-      { role: 'Event Logistics Lead (Agera)', company: 'MoraSpirit Special Projects', years: '2025 – 2026' },
-      { role: 'Selection Team & Organizing Member', company: 'SLIoT, Sakura (CSE40), Codejam by CSE', years: '2024 – 2025' },
-      { role: 'School Leaver Trainee', company: 'Bank of Ceylon (BOC)', years: '2021' },
+      { role: 'Web Dev Pillar Head', company: 'IESL JIY UIY', years: '2026' },
+      { role: 'Special Project Pillar', company: 'MoraSpirit', years: '2025' },
+      { role: 'Selection Committee', company: 'SLIoT', years: '2025' },
+      { role: 'Logistics Committee', company: 'CSE40 Celebration', years: '2025' },
     ],
     education: [
       {
-        degree: 'BSc. Engineering (Hons) in Computer Science & Engineering (GPA 3.35)',
+        degree: 'BSc Eng Hons, Computer Science & Engineering (Data Science & Engineering | CGPA 3.4)',
         school: 'University of Moratuwa',
         years: '2023 – Present',
       },
       {
-        degree: 'G.C.E. Advanced Level – Physical Science (3 As, District 31st)',
+        degree: 'G.C.E. A/L 2021 (3As) & G.C.E. O/L 2018 (9As)',
         school: 'Maliyadeva College, Kurunegala',
-        years: '2021',
+        years: '2008 – 2022',
       },
     ],
   },
@@ -198,6 +198,33 @@ const config: PortfolioConfig = {
   ],
 
   projects: [
+    {
+      title: 'Meet Me Maldives',
+      tagline: '8-microservice tourism marketplace with gRPC, Kafka, and Saga orchestration.',
+      description:
+        'Connects travelers, local merchants, and content creators with temporary inventory/price-lock mechanisms, BML payment processing (USD/MVR), real-time Socket.IO chat, and Jenkins CI/CD to AWS ECS Fargate.',
+      stack: ['React', 'Flutter', 'Spring Boot', 'Kafka', 'gRPC', 'AWS ECS'],
+      status: 'Live',
+      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
+    },
+    {
+      title: 'AIOps Incident Analysis Platform on AWS',
+      tagline: 'AI-powered root-cause analysis with Amazon Bedrock, EKS, and ArgoCD.',
+      description:
+        'Automated incident assistant analyzing CloudWatch logs, Prometheus metrics, and EKS pod health via Bedrock Agents and Lambda tools, backed by Terraform IaC, GitHub Actions CI, and ArgoCD GitOps.',
+      stack: ['Python', 'Terraform', 'Kubernetes', 'ArgoCD', 'Prometheus', 'AWS Bedrock'],
+      status: 'Shipped',
+      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
+    },
+    {
+      title: 'Hierarchical Time Series Forecasting',
+      tagline: 'Robust deep learning model for probabilistic forecasting (Final Year Project).',
+      description:
+        'Develops a learnable distributional forecasting mechanism capturing skewness, heavy tails, and multimodal uncertainty alongside an end-to-end error-correction branch for correlated time series.',
+      stack: ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Pytest'],
+      status: 'In progress',
+      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
+    },
     {
       title: 'CI-Insights',
       tagline: 'Enterprise CI/CD intelligence & observability platform.',
@@ -273,30 +300,37 @@ const config: PortfolioConfig = {
 
   moments: {
     title: 'Proud *moments.*',
-    subtitle: 'Leadership, teamwork, and engineering milestones.',
+    subtitle: 'Competition highlights and hackathon awards.',
     items: [
       {
         value: '2nd',
         unit: 'Runner-Up',
-        title: 'Devthon 3.0 National Hackathon',
-        detail: 'Awarded 2nd Runner-Up among 200+ teams across 22 universities in a national web development competition (Feb–Mar 2026).',
+        title: 'Devthon 2026',
+        detail: 'Awarded Second Runner-Up at Devthon 2026.',
       },
-      { value: 'Pillar', unit: 'Head', title: 'Web Development Lead', detail: 'Led the Web Development Pillar for IESL JIY UIY 2026.' },
-      { value: 'Logistics', unit: 'Lead', title: 'MoraSpirit Special Projects', detail: 'Headed event logistics for MoraSpirit Agera, coordinating execution across teams.' },
-      { value: '4+', unit: 'Events', title: 'Community & Teamwork', detail: 'Contributed to SLIoT Selection Team, MoraSpirit, Sakura (CSE40 Celebration), and Codejam by CSE.' },
-      { value: 'GPA', unit: '3.35', title: 'Academic Excellence', detail: 'BSc Engineering (Hons) in Computer Science & Engineering at University of Moratuwa.' },
-      { value: '31st', unit: 'Rank', title: 'District Rank (A/L)', detail: '3 As (Distinction) in Physical Science at G.C.E. Advanced Level Examination.' },
+      {
+        value: 'Finalist',
+        unit: '2026',
+        title: 'Proxy Maze 2026',
+        detail: 'Selected as a Finalist in Proxy Maze 2026.',
+      },
+      {
+        value: 'Finalist',
+        unit: '2024',
+        title: 'Ballerina 2024',
+        detail: 'Most Popular Innovation Finalist at Ballerina 2024.',
+      },
     ],
   },
 
   contact: {
     title: "Let's *talk.*",
     text: 'Interested in working together or hiring for a Full-Stack, Mobile, DevOps, or AI engineering role? My inbox is always open.',
-    email: 'sithumwickramanayake2003@gmail.com',
+    email: 'sithum.22@cse.mrt.ac.lk',
     links: [
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sithumwickramanayake/' },
       { label: 'GitHub', href: 'https://github.com/Sithum-Bimsara' },
-      { label: 'Email', href: 'mailto:sithumwickramanayake2003@gmail.com' },
+      { label: 'Email', href: 'mailto:sithum.22@cse.mrt.ac.lk' },
     ],
   },
 };
