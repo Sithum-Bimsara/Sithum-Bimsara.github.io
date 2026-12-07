@@ -239,19 +239,6 @@ const config: PortfolioConfig = {
       link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
     },
     {
-      title: 'Hierarchical Time Series Forecasting',
-      tagline: 'Robust deep learning model for probabilistic forecasting (Final Year Project).',
-      description:
-        'Research and implementation of a robust probabilistic deep learning architecture for interconnected hierarchical time series.',
-      highlights: [
-        'Investigating probabilistic forecasting methods capable of handling non-Gaussian distributions, skewness, heavy tails, and multimodal uncertainty.',
-        'Developing a learnable distributional forecasting head paired with an end-to-end error-correction branch to preserve long-term equilibrium across series.',
-      ],
-      stack: ['Python', 'PyTorch', 'NumPy', 'Pandas', 'Pytest'],
-      status: 'In progress',
-      link: { label: 'View GitHub', href: 'https://github.com/Sithum-Bimsara' },
-    },
-    {
       title: 'CI-Insights',
       tagline: 'Enterprise CI/CD intelligence & observability platform.',
       description:
@@ -293,22 +280,6 @@ const config: PortfolioConfig = {
         'media/projects/agentic-ai/06-cli-web-2.png',
       ],
       link: { label: 'View on GitHub', href: 'https://github.com/Sithum-Bimsara/Agentic-AI-Suite' },
-    },
-    {
-      title: 'Advanced RAG with Groq & Open-Source LLMs',
-      tagline: 'Ultra-fast document Q&A with zero proprietary API cost.',
-      description:
-        'A Retrieval-Augmented Generation pipeline combining local vector embeddings with Groq LPU inference for fast, cost-free document Q&A.',
-      highlights: [
-        'Implemented web document ingestion with WebBaseLoader, chunking via RecursiveCharacterTextSplitter, and similarity retrieval using FAISS + Ollama embeddings.',
-        'Built an interactive Streamlit interface streaming context-grounded answers through LangChain retrieval chains.',
-      ],
-      stack: ['Python', 'LangChain', 'Groq', 'Ollama', 'FAISS', 'Streamlit'],
-      status: 'Shipped',
-      link: {
-        label: 'View on GitHub',
-        href: 'https://github.com/Sithum-Bimsara/Advanced-RAG-with-Open-Source-LLMs-and-Groq',
-      },
     },
     {
       title: 'LangChain Dual-LLM Chatbot',
