@@ -27,7 +27,7 @@ const config: PortfolioConfig = {
   hero: {
     eyebrow: 'Full-Stack • Mobile • DevOps • AI/ML Engineer',
     title: 'Full-Stack *Engineer.*',
-    intro: 'I architect resilient cloud platforms, automated CI/CD pipelines, and high-performance web and mobile applications with AI integration.',
+    intro: 'I bridge the gap between software engineering, mobile development, machine learning, and cloud infrastructure.',
     backdropWord: 'SITHUM',
     // Your animated hero. Full guide: README, "Create your animated hero".
     video: 'media/hero.mp4',
@@ -47,9 +47,7 @@ const config: PortfolioConfig = {
   about: {
     greeting: "Hi, I'm *Sithum.*",
     paragraphs: [
-      'Passionate about designing and building scalable, intelligent, and reliable software systems—with a strong focus on distributed systems, cloud-native architectures, and Artificial Intelligence.',
-      'From multi-tenant enterprise platforms and cross-platform mobile apps to GitOps-driven Kubernetes infrastructure and deep learning research, I enjoy turning complex engineering problems into practical, production-ready solutions.',
-      'Beyond core engineering, I actively contribute to university and tech community initiatives—serving as Web Dev Pillar Head for IESL JIY UIY (2026), Special Project Pillar at MoraSpirit (2025), and Selection & Logistics Committee member for SLIoT and CSE40 Celebration.',
+      'I architect resilient cloud platforms, automated CI/CD pipelines, and high-performance web and mobile applications with AI integration.',
     ],
     buttons: [
       { label: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/sithumwickramanayake/' },
@@ -149,27 +147,33 @@ const config: PortfolioConfig = {
       {
         role: 'Associate Software Engineer',
         company: 'Suntec Information Systems (Pvt) Ltd',
+        location: 'Rawathawaththa, Sri Lanka',
         start: '06/2026',
         end: 'Present',
-        summary: 'Developing multi-tenant Payroll & Employee Management platforms and Accounting ERP modules.',
+        summary: 'Developing multi-tenant accounting systems, companion mobile applications, and enterprise platforms.',
         highlights: [
-          'Developed a multi-tenant Payroll & Employee Management Platform using .NET, Angular, SQL Server, and Flutter, with microservices deployed on a self-managed Kubernetes cluster with canary deployments and tenant-level data isolation.',
-          'Published the companion mobile application on the Google Play Store.',
-          'Contributed to developing and enhancing modules of an Accounting ERP, covering accounts receivable, accounts payable, bank reconciliation, and financial reporting.',
+          'Engineered a multi-tenant accounting & payroll system and published its companion mobile application to Google Play Store.',
+          'Built and enhanced core modules across Accounting ERP (accounts receivable/payable, bank reconciliation, financial reporting), payroll, and e-commerce enterprise systems.',
+          'Deployed microservices on self-managed Kubernetes (canary deployments, tenant-level isolation) and AWS ECS/ECR with Docker and Kafka event streaming.',
+          'Implemented new features, resolved critical bugs, and improved overall application performance.',
         ],
-        stack: ['.NET', 'Angular', 'Flutter', 'SQL Server', 'Kubernetes'],
+        stack: ['Flutter', 'Angular', '.NET', 'SQL Server', 'Kubernetes', 'AWS ECS', 'Kafka', 'Docker'],
       },
       {
         role: 'Intern Software Engineer',
         company: 'Fcode Labs (Pvt) Ltd',
+        location: 'Nugegoda, Sri Lanka',
         start: '11/2025',
         end: '05/2026',
-        summary: 'Built full-stack enterprise web features, REST APIs, and automated test suites.',
+        summary: 'Built and maintained full-stack enterprise web applications and serverless services.',
         highlights: [
-          'Contributed to both frontend and backend development of an enterprise web application, building React and TypeScript interfaces, Express.js REST APIs, and Prisma-powered PostgreSQL services.',
-          'Wrote automated tests with Jest and Supertest, resolved bugs, and worked in an Agile team through sprint planning and code reviews.',
+          'Contributed to the development and maintenance of enterprise web applications using React, TypeScript, Node.js, Express.js, and REST APIs.',
+          'Designed relational database models and queries with PostgreSQL and Prisma.',
+          'Implemented serverless backend workflows and cloud functions using AWS Lambda.',
+          'Wrote automated tests with Jest and Supertest, collaborated closely in Agile teams through sprint planning, daily stand-ups, and thorough code reviews.',
+          'Utilized AI-assisted development tools (ChatGPT, GitHub Copilot) to accelerate debugging and development speed.',
         ],
-        stack: ['React', 'TypeScript', 'Express.js', 'Prisma', 'PostgreSQL', 'Jest'],
+        stack: ['React', 'TypeScript', 'Node.js', 'Express.js', 'Prisma', 'PostgreSQL', 'AWS Lambda', 'Jest'],
       },
     ],
     earlier: [
