@@ -2,7 +2,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion
 import { useLayoutEffect, useRef, useState } from 'react';
 import config from '../portfolio.config';
 import type { Moment } from '../types';
-import { Reveal, Rich, SectionLabel, sectionIndex } from '../lib';
+import { asset, Reveal, Rich, SectionLabel, sectionIndex } from '../lib';
 
 const { moments } = config;
 const index = sectionIndex('moments');
@@ -14,13 +14,33 @@ function Card({ m, i }: { m: Moment; i: number }) {
         <span>{String(i + 1).padStart(2, '0')}</span>
         <span className="h-1.5 w-1.5 rounded-full bg-accent" />
       </div>
+      {m.image && (
+        <div className="my-3 overflow-hidden rounded-2xl border border-line bg-paper">
+          <img
+            src={asset(m.image)}
+            alt={m.title}
+            loading="lazy"
+            className="h-32 w-full object-cover object-center md:h-44"
+          />
+        </div>
+      )}
       <div>
         <div className="flex items-baseline gap-2">
-          <span className="text-[clamp(4rem,9vw,6.5rem)] font-bold leading-none tracking-[-0.05em]">{m.value}</span>
-          {m.unit && <span className="serif-accent text-3xl text-muted">{m.unit}</span>}
+          <span
+            className={`font-bold leading-none tracking-[-0.05em] ${
+              m.image ? 'text-3xl md:text-4xl' : 'text-[clamp(4rem,9vw,6.5rem)]'
+            }`}
+          >
+            {m.value}
+          </span>
+          {m.unit && (
+            <span className={`serif-accent text-muted ${m.image ? 'text-xl md:text-2xl' : 'text-3xl'}`}>
+              {m.unit}
+            </span>
+          )}
         </div>
-        <div className="mt-6 text-xl font-semibold tracking-tight">{m.title}</div>
-        <p className="mt-2 leading-relaxed text-muted">{m.detail}</p>
+        <div className={`${m.image ? 'mt-3' : 'mt-6'} text-xl font-semibold tracking-tight`}>{m.title}</div>
+        <p className="mt-2 line-clamp-3 leading-relaxed text-muted">{m.detail}</p>
       </div>
     </div>
   );

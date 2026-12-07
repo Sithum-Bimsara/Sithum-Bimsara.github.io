@@ -109,7 +109,7 @@ export type Project = {
   link?: Link;
 };
 
-export type Moment = { value: string; unit?: string; title: string; detail: string };
+export type Moment = { value: string; unit?: string; title: string; detail: string; image?: string };
 
 export type PortfolioConfig = {
   site: {

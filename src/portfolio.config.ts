@@ -324,6 +324,13 @@ const config: PortfolioConfig = {
         title: 'Ballerina 2024',
         detail: 'Most Popular Innovation Finalist at Ballerina 2024.',
       },
+      {
+        value: 'Finalist',
+        unit: '2025',
+        title: 'Mobitel CodeBlast 2025',
+        detail: "Finalist at the Mobitel CodeBlast Hackathon Challenge 2025 during Sri Lanka's First National AI Expo & Conference.",
+        image: 'media/moments/mobitel-codeblast-2025.jpg',
+      },
     ],
   },
 
